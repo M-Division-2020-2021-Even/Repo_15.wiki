@@ -19,7 +19,9 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |11|How will the machine be used?|To wind the machine in proper way|function|
 
 
-## Basic Survey and Requirements
+
+
+##  1.2 Basic Survey and Requirements
          Table2:Observations from literature survey
 
 |sl no| Observations from surveys|  Requirements|
@@ -28,3 +30,52 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |2|cost|Machine should be built within minimum budget|
 |3|Material to be used|Material used should be non toxic and light weight|
 |4|Pattern of winding|circle|
+
+##  1.3 Identifying Client's Objectives
+      Step 1: Prepare a list of design objectives
+
+      Table 3: Objectives identified
+
+|sl no|objectives|
+|-----|----------|
+|1|machine should be semiautomatic|
+|2|machine should be portable|
+|3|machine should be user friendly|
+|4|pattern of winding machine should be circle|
+
+## Problem definition version 1.1 :- 
+Design a semiautomatic ribbon winding machine which is portable,user friendly and which is winding in a circular manner.
+
+## 1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+
+      Table 4: Identified Constraints
+
+|sl no|constraints|
+|-----|-----------|
+|1|Machine should be less weighed|
+|2|Dimension should be around 5 cubic feet|
+|3|Machine should be made up of non toxic materials|
+|4|Cost of the machine should be within Rs-4000|
+
+## Problem definition version 1.2 :-
+Design a semiautomatic ribbon winding machine which is portable, user friendly and which is winding in a circular manner. Machine should be less weighed and the volume of the machine should not exceed volume of 5 cubic feet. It should be made up of non toxic material. The cost of the machine should be not exceed Rs 4000.
+
+## 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+          Table 5: Identified Functions
+
+|sl no|Functions|
+|-----|---------|
+|1|Holding of unwinded of the ribbon|
+|2|Winding of the ribbon in the circular manner|
+|3|Tangling of the ribbon should be avoided|
+
+## Problem definition version 1.3 :-
+Design a semiautomatic ribbon winding machine which is portable, user friendly and which is winding in a circular manner. Machine should be less weighed and the volume of the machine should not exceed volume of 5 cubic feet. It should be made up of non toxic material. The cost of the machine should be not exceed Rs 4000.Unwinded ribbon would be placed at one side of the machine and winding takes place on the other side. During winding tangling should be avoided in order to smooth flow of the ribbon
+
+
+
