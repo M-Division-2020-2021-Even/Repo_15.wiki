@@ -82,4 +82,30 @@ Below mentioned are some of the links we have gone
 * Scroll saw
 * nut and bolts
 * screw drives
+* Dc motors
+* 775 Motor
+* belt
 
+
+|sl no|components and parts used|mechanism/working principle identified|
+|-----|-------------------------|--------------------------------------|
+|1|ardunino nano|Arduino is an open-source electronics platform based on easy-to-use hardware and software.|
+|2|dc motor|The DC motor is the motor which converts the direct current into the mechanical work|
+|3| rod| support to the machine|
+|4|Drill machine| used to cut a round hole into or through metal, plastic, wood, or other solid materials through turning and advancing rotary drill bits into a workpiece.|
+|5|wooden boards|used as a platform for the machine|
+|6|nut and bolts|used to attach the required materials to the board|
+
+
+## Observe in local market, online market and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give brief description with images.
+
+
+Local market places :-
+* College labs :- Over exploration lab, KLE Technological University campus, Hubli
+
+ online market :-
+* Flipkart
+* Amazon
+* Snapdeal
+* https://www.banggood.com/custlink/Gmv...
+* https://www.banggood.com/custlink/3mG...
