@@ -10,3 +10,9 @@
 
 # Assembly Animation
 ![AssemblyAnimation.gif](https://github.com/M-Division-2020-2021-Even/Repo_15/blob/7e7c4934c08ea2c07217a1a1861817dddd67fc4c/AssemblyAnimation.gif)
+
+## Side View
+![Side View.png](https://github.com/M-Division-2020-2021-Even/Repo_15/blob/fff45dc730d02bd44dbc1a9c06a99e40df17f992/Side%20View.png)
+
+## Back View
+![Back View.png](https://github.com/M-Division-2020-2021-Even/Repo_15/blob/fff45dc730d02bd44dbc1a9c06a99e40df17f992/Back%20View.png)
