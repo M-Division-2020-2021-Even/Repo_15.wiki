@@ -16,3 +16,6 @@
 
 ## Back View
 ![Back View.png](https://github.com/M-Division-2020-2021-Even/Repo_15/blob/fff45dc730d02bd44dbc1a9c06a99e40df17f992/Back%20View.png)
+
+# Main Circuit
+![Final Circuit.png](https://github.com/M-Division-2020-2021-Even/Repo_15/blob/2e6ccd7f79722d88678815416b71e1aea35707da/Final%20Circuit.png)
