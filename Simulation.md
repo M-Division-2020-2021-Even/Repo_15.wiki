@@ -1,5 +1,5 @@
 # Download Parts and Assembly files:- [Click Here](https://github.com/M-Division-2020-2021-Even/Repo_15/raw/main/3dModel_AWM_Team15.zip)
-# Circuit and 3d Modelling Simulation :- [Video in Google Drive](https://drive.google.com/file/d/1sOJzHjRJ5-hy5ds2O5NnvqNkeN382JMk/view?usp=sharing)
+# Circuit and 3d Modelling Simulation:- [Video in Google Drive](https://drive.google.com/file/d/1sOJzHjRJ5-hy5ds2O5NnvqNkeN382JMk/view?usp=sharing)
 # Watch Video Documentation:- [Here](https://drive.google.com/file/d/17vCISh7aHkhovPyBFx7foOlr3cEjls_0/view?usp=sharing)
 # Final Assembly
 ## Front View
